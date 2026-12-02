@@ -5,7 +5,7 @@
 - **Họ và tên:** Đỗ Lý Hoàng Nam
 - **MSSV:** 2A202603777
 - **Link repo:** `https://github.com/DoLyHoangNam/K5-L3B-Track3-Day18-DoLyHoangNam-2A202603777-MemorySystems4Agent`
-- **Commit base khi triển khai:** `fab9df1` *(cập nhật bằng hash commit bài nộp ngay khi push lên nhánh `main`)*
+- **Commit code đã chạy test & benchmark:** `4855c80`
 - **Môi trường thực tế:** Windows 11, Python 3.11.7 (virtualenv `.venv`), `pytest==8.4.2`, `tabulate==0.9.0`, `python-dotenv==1.0.1`
 - **Lệnh cài đặt và chạy kiểm chứng (từ root repo):**
 

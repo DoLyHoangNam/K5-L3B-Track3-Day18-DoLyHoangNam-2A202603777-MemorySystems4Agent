@@ -1,0 +1,11 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.7, pytest-8.4.2, pluggy-1.7.0 -- C:\Users\admin\LabTeam\TH day 18\K5-L3B-Track3-Day18-DoLyHoangNam-2A202603777-MemorySystems4Agent\.venv\bin\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\admin\LabTeam\TH day 18\K5-L3B-Track3-Day18-DoLyHoangNam-2A202603777-MemorySystems4Agent
+configfile: lab\config\pytest.ini
+collecting ... collected 7 items / 5 deselected / 2 selected
+
+lab/tests/student/test_agents.py::test_bonus_b1_confidence_threshold_filtering PASSED [ 50%]
+lab/tests/student/test_agents.py::test_bonus_b2_controlled_memory_decay PASSED [100%]
+
+======================= 2 passed, 5 deselected in 0.13s =======================
